@@ -1,0 +1,13 @@
+# secrets - NEVER commit database URLs or passwords
+.env
+.vscode/
+*.env
+
+# python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# local test databases
+*.db

@@ -1,0 +1,13 @@
+{
+  "_note": "Edit to match your two DataNiz accounts. device_id must equal the value stored in the device column of the NeonDB table. peer_data_shared_since = UTC time the teammate's sharing to you was enabled (earliest shared row in YOUR database).",
+  "local_house": "A",
+  "peer_house": "B",
+  "peer_data_shared_since": "2026-11-29T20:00:00Z",
+  "devices": [
+    {"device_id": "REPLACE_fridge1_A", "device_name": "SmartFridge1", "house": "A", "device_type": "refrigerator", "location": "kitchen"},
+    {"device_id": "REPLACE_fridge2_A", "device_name": "SmartFridge2", "house": "A", "device_type": "refrigerator", "location": "garage"},
+    {"device_id": "REPLACE_dishwasher_A", "device_name": "SmartDishwasher", "house": "A", "device_type": "dishwasher", "location": "kitchen"},
+    {"device_id": "REPLACE_fridge1_B", "device_name": "SmartFridge1", "house": "B", "device_type": "refrigerator", "location": "kitchen"},
+    {"device_id": "REPLACE_dishwasher_B", "device_name": "SmartDishwasher", "house": "B", "device_type": "dishwasher", "location": "kitchen"}
+  ]
+}
